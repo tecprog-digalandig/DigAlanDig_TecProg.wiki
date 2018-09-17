@@ -1,22 +1,24 @@
 ## Introduction
 
-This document aims to help those who wish to contribute to development of the game DigAlanDig.
+This document aims to help those who wish to contribute to the development of the game DigAlanDig.
 
 ## Commits Policy
 
-The commits must be written in english, always started with one tag, in brackets, of what kind of modification was made, followed by one space and a message explaining what was changed on the code. 
+The commits must be written in english, always started with one tag, in brackets, containing what kind of modification was made, followed by one space and a message explaining the code changes. 
 
 ![#c5f015](https://placehold.it/12/c5f015/000000?text=+) Examples:<br/>
 
-```"[FIX] commit's messege...."```<br/>
+```"[CODE] commit's message...."```<br/>
 
-```"[UPDATE] commit's messege...."```
+```"[FIX] commit's message...."```<br/>
+
+```"[UPDATE] commit's message...."```
 
 ## Branches Policy
 
 ### *master*
 
-It's where you'll find the most stable version of the project, it's protected, so isn't allow commits or pushes on this branch
+It's where you'll find the most stable version of the project, but it's protected, so it isn't allowed to commit or push to this branch.
 
 ### *devel*
 
